@@ -220,5 +220,3 @@ However, the application is fully containerized and can be deployed to any Docke
 ## 11. Notes
 
 * This project is submitted as **Capstone Project 2** for **ML Zoomcamp**
-* Focus was placed on **system design, robustness, and reproducibility**, rather than only model performance
-* The architecture mirrors real-world ML services with strict frontend-backend separation.
