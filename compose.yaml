@@ -1,0 +1,20 @@
+services:
+  # FastAPI Backend
+  backend:
+    image: backend-drone-detection:001
+    container_name: backend-drone-detection
+    ports:
+        - "9012:9012" 
+    restart: always
+
+  # Streamlit Frontend
+  frontend:
+    image: frontend-drone-detection:002
+    container_name: frontend-drone-detection
+    ports:
+      - "8501:8501"   # Expose port 8501 so you can see it in your browser
+    depends_on:
+      - backend       # Tells Docker to start backend first
+    environment:
+      # Instead of 'localhost', we use the service name 'backend' defined above
+      - BACKEND_URL=http://backend:9012

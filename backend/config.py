@@ -1,0 +1,3 @@
+IOU_THRESHOLD = 0.5
+CONF_THRESHOLD = 0.6
+MODEL_HASH = "drone_yolo11_v1"
