@@ -16,6 +16,14 @@ The service is intended to be used as an automated visual inspection or monitori
 
 ---
 
+## Application Demo
+
+Below is a screenshot of the Streamlit frontend interacting with the FastAPI backend:
+
+![Drone Detection Demo](assets/app_demo.png)
+
+---
+
 ## 2. Project Structure
 
 ```text
