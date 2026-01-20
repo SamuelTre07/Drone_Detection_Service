@@ -95,6 +95,15 @@ This ensures a clean separation between experimentation and deployment.
 * The trained model artifact is committed
 * The entire system can be reproduced via Docker without local environment setup
 
+### Rerunning the notebook
+The notebook used in experimentation was run in Google Colaboratory, which provided free GPU compute that helped immensely in training and experimentation. These are the steps to follow to run the notebook in Google Colab:
+
+- Download the Dataset by cloning the repo [here](https://github.com/SamuelTre07/Drone_Detection_Dataset).
+- Then, in your Google Drive account, create a folder `ML_Directory`. Inside this directory, create another directory named `Drone_Detection_YOLO`. It is the project folder, and inside it is where all the model artifacts will live.
+- Inside `Drone_Detection_YOLO` directory, create a folder `dataset`. The dataset should be inside this folder.
+- Then upload the `train/` and `val/` folders to the `dataset` folder created in your Google Drive account.
+- Now, you can run the notebook in the Colaboratory linked with the Google Account used above, and the notebook will run seamlessly.
+
 ---
 
 ## 7. Model Deployment
